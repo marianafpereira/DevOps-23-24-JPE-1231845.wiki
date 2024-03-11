@@ -23,7 +23,7 @@ On this page, I showcase images depicting the steps I took to achieve the projec
 ![step 7](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/057844dd-6f26-4ff2-94d0-591b0ba8e335)
 
 ## Step 8
-![step 8](![step 10](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/8e3746bc-afc0-4f21-a65f-55397351a13d))
+![step 8](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/8e3746bc-afc0-4f21-a65f-55397351a13d))
 
 ## Step 9
 ![step 9](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/a5f19262-ef4d-44d4-a4ba-5b3e46495697)
