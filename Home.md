@@ -61,3 +61,8 @@ Include sections describing analysis, design, and implementation of requirements
 Follow a tutorial-style format.
 Include steps used to achieve requirements and justifications for options.
 Include sections dedicated to the analysis and implementation of the alternative solution.
+
+For better understanding of terms used on this project please visit:
+* [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary)
+* [Project Images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images)
+* [README](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/README.md)
