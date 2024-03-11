@@ -1,5 +1,3 @@
-# Glossary
-
 ## Version Control: 
 A system that records changes to files over time so that you can recall specific versions later. Git is a popular version control system.
 
