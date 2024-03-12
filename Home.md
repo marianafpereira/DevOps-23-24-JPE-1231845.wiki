@@ -74,7 +74,14 @@ The new fields added include jobYears, jobTitle, and email. The email field also
 
 Please refer to the individual sections for a detailed explanation of each step. We hope this document helps you understand the processes and practices used in this assignment.
 
-## 1. Tutorial
+## Part 1: Direct Work on Master Branch
+
+### Objective
+
+To implement the initial setup and a new feature directly on the master branch without using additional branches.
+
+## 1. Tutorial for v1.0.0
+
 The first step in the assignment is to create a new Git repository and set it up for the project. This involves creating a new repository on GitHub, initializing a local repository and pushing the initial commit to the remote repository.
 
 In this part of the project, we are setting up a new Git repository for the Employee Management System. Here's a detailed explanation of each step:  
@@ -82,7 +89,7 @@ In this part of the project, we are setting up a new Git repository for the Empl
 2. Once the repository is created on GitHub, a new folder is created locally for the repository. This can be done using the file explorer on your computer or through the command line with the mkdir command.  
 3. After creating the local folder, navigate into this folder using the command line and initialize a new Git repository with the git init command. This command creates a new Git repository in the current directory.  
 4. To ensure that certain files and directories are not tracked by Git, a .gitignore file is created. This file specifies intentionally untracked files that Git should ignore. Files already tracked by Git are not affected. In this case, the .idea directory is added to the .gitignore file to ensure that it is ignored during version control.  
-5. The next step is to link the local Git repository to the remote repository on GitHub. This is done using the git remote add origin <repository-url> command, where <repository-url> is the URL of the repository on GitHub.6After linking the local and remote repositories, the status of the Git repository can be checked using the git status command. This command displays the state of the working directory and the staging area. It lets you see which changes have been staged, which haven’t, and which files aren’t being tracked by Git.  
+5. The next step is to link the local Git repository to the remote repository on GitHub. This is done using the git remote add origin <repository-url> command, where <repository-url> is the URL of the repository on GitHub. After linking the local and remote repositories, the status of the Git repository can be checked using the git status command. This command displays the state of the working directory and the staging area. It lets you see which changes have been staged, which haven’t, and which files aren’t being tracked by Git.  
 6. All the files in the local repository are then added to the Git staging area using the git add . command. This command adds all the files in the current directory to the staging area, preparing them for the next commit.  
 7. The changes are then committed to the local Git repository using the git commit -m "[Initial] commit" command. This command creates a new commit with a message indicating what changes were made.  
 8. Finally, the changes are pushed to the main branch of the remote repository on GitHub using the git push -u origin main command. This command pushes the commits on the main branch to the remote repository named origin.  
@@ -112,6 +119,10 @@ The assignment comprises several essential tasks:
 13. Merge and Tag: Merge the bug fix branch into the master branch and tag the repository as v1.3.1.
 14. Assignment Conclusion: Mark the repository with the tag ca1-part2 upon completing the assignment.
 
+## 2. Tutorial for ca-part1
+
+To complete the tasks outlined in the assignment, follow these steps using the command line or Git Bash:
+
 #### 1. Copying the Tutorial Application
 
 The initial steps of the assignment involve setting up the project repository. This is done by cloning an existing
@@ -129,7 +140,7 @@ repository from GitHub into a new folder named CA1. Here's a detailed explanatio
    further development. In the following steps of the assignment, you will modify this application to add new features
    and functionality.
 
-#### 2. Runnig the Spring Boot Application
+#### 2. Running the Spring Boot Application
 
 The initial steps of the assignment involve setting up the project repository. This is done by adding all the files in
 the current directory to the Git staging area, moving the files from the tut-react-and-spring-data-rest folder to the
@@ -154,7 +165,7 @@ application by navigating to http://localhost:8080 in a web browser. Here's a de
 These steps set up the project repository and prepare it for further development. As you continue to work on the
 project, you will create more issues, make more commits, and create more tags to track your progress.
 
-#### 3. V1.1.0 of CA1
+#### 3. Tutorial for V1.1.0 of CA1
 
 The initial steps of the assignment involve setting up the project repository. This is done by copying the 'basic'
 directory and the 'pom.xml' file from the 'tut-react-and-spring-data-rest' directory to the 'CA1' directory,
@@ -179,7 +190,7 @@ of the remote repository. Here's an explanation of the steps:
 These steps set up the project repository and prepare it for further development. As you continue to work on the
 project, you will create more issues, make more commits, and create more tags to track your progress.
 
-#### 4. # V1.2.0, V1.2.1 and ca1-part1
+#### 4. Tutorial for V1.2.0, V1.2.1 and ca1-part1
 
 In this part of the project, we are extending the functionality of the Employee Management System by adding a new field
 to the Employee entity and creating unit tests to ensure the correct functionality of this new field. Here's a detailed
@@ -205,7 +216,14 @@ These steps extend the functionality of the Employee Management System by adding
 creating unit tests for this new field. They also demonstrate the use of Git for version control, including committing
 changes, pushing commits to a remote repository, and creating and pushing tags.
 
-#### 5. # V1.3.0
+## Part 2:  Work with Branches
+
+### Objective
+
+To implement new features and fixes on separate branches, then merge these branches into the master branch. 
+This approach allows for isolated development of each feature or fix, reducing the risk of conflicts and making it easier to track changes.
+
+#### 1. Tutorial for V1.3.0
 
 In this part of the project, we are extending the functionality of the Employee Management System by adding a new field,
 email, to the Employee entity and ensuring that the server only accepts Employees with valid email addresses. Here's a
@@ -238,7 +256,7 @@ These steps extend the functionality of the Employee Management System by adding
 and creating unit tests for this new field. They also demonstrate the use of Git for version control, including creating
 branches, merging changes, committing changes, pushing commits to a remote repository, and creating and pushing tags.
 
-#### 5. # V1.3.1 and ca1-part2
+#### 2. Tutorial for V1.3.1 and ca1-part2
 
 In this part of the project, we are enhancing the functionality of the Employee Management System by adding validation
 to the email field in the Employee entity. Here's a detailed explanation of each step:
@@ -278,7 +296,7 @@ Employee entity and creating unit tests for this new validation. They also demon
 control, including creating branches, merging changes, committing changes, pushing commits to a remote repository, and
 creating and pushing tags.
 
-## 2. Examination of an Alternative Version Control Solution: Mercurial SCM
+## 2. Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM
 
 Mercurial, like Git, is a free, distributed version control system, also known as a revision control system or Mercurial
 source control. It's utilized by software development teams to manage and track changes across projects. Despite its
@@ -313,7 +331,7 @@ The subsequent section offers an examination of Mercurial as an alternative vers
 emphasizes its features, contrasts with Git, and its potential application to the assignment objectives. However, it was
 not utilized in the assignment.
 
-### Contrast with Git
+### 1. Contrast with Git
 
 1. Simplicity: Mercurial is frequently commended for its simplicity and direct command set. Novice users might perceive
    Mercurial to be more accessible than Git, which possesses a steeper learning curve due to its more comprehensive set
@@ -363,6 +381,16 @@ I learned about the importance of version control in managing and tracking chang
 Another conclusion I have after developing this project is that both Git and Mercurial are powerful distributed version control systems that aid developers in tracking and managing changes to their codebase. Git, with its extensive set of features and commands, offers a high degree of flexibility and efficiency, particularly for large projects. It also boasts a broader adoption, leading to a larger ecosystem of tools and integrations. On the other hand, Mercurial is often praised for its simplicity and straightforward command set, making it potentially more accessible for beginners or teams seeking a more streamlined workflow. While Git's model allows for lightweight and easily manageable branches, Mercurial adopts a slightly different approach where branches are permanent and clones are often used for feature development. Ultimately, the choice between Git and Mercurial depends on the specific requirements of the project, the team's familiarity with the tools, and the existing infrastructure and tooling. Both systems are capable of achieving the objectives outlined in this assignment, but the workflow and commands will differ.  
 
 These frameworks are widely used in the industry and learning to work with them has been a valuable addition to my skill set. Overall, this project was a great opportunity to apply and deepen my understanding of these concepts. It was a challenging but rewarding experience that has enhanced my skills as a developer.
+
+In the course of this project, I attempted to implement the ca-part2 using branches in Mercurial. However, due to time constraints and the fact that the repository was local, I encountered difficulties in merging the branches I had created. Specifically, I encountered an error stating "merging with a working directory ancestor has no effect".  
+
+This error typically occurs when you try to merge a branch with its ancestor, which is essentially a no-op in Mercurial. In other words, Mercurial is informing you that the branch you're trying to merge is an ancestor of your current working directory, and thus, there are no changes to merge.  
+
+To resolve this issue, you need to ensure that the branch you're trying to merge has changes that are not present in your current working directory. This could involve checking out to the correct branch or making sure you've committed all changes on the branch you want to merge.  
+
+Commands like hg heads, hg branches, and hg update can be used to inspect the state of your repository and navigate between different branches. If you're still unable to merge, it might be helpful to use the hg log -G command to visualize the commit history and understand the relationship between different branches.  
+
+In summary, while I attempted to use Mercurial's branching feature for the ca-part2 implementation, I encountered a merge error due to the branch being an ancestor of the current working directory. Despite trying various commands to resolve the issue, I was unable to successfully merge the branches within the given timeframe.
 
 ## More informations:
 
