@@ -154,7 +154,7 @@ application by navigating to http://localhost:8080 in a web browser. Here's a de
 These steps set up the project repository and prepare it for further development. As you continue to work on the
 project, you will create more issues, make more commits, and create more tags to track your progress.
 
-#### 3. V1.0.0 of CA1
+#### 3. V1.1.0 of CA1
 
 The initial steps of the assignment involve setting up the project repository. This is done by copying the 'basic'
 directory and the 'pom.xml' file from the 'tut-react-and-spring-data-rest' directory to the 'CA1' directory,
