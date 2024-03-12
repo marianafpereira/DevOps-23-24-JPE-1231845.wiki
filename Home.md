@@ -296,7 +296,7 @@ Employee entity and creating unit tests for this new validation. They also demon
 control, including creating branches, merging changes, committing changes, pushing commits to a remote repository, and
 creating and pushing tags.
 
-## 2. Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM
+## Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM
 
 Mercurial, like Git, is a free, distributed version control system, also known as a revision control system or Mercurial
 source control. It's utilized by software development teams to manage and track changes across projects. Despite its
@@ -390,7 +390,7 @@ To resolve this issue, you need to ensure that the branch you're trying to merge
 
 Commands like hg heads, hg branches, and hg update can be used to inspect the state of your repository and navigate between different branches. If you're still unable to merge, it might be helpful to use the hg log -G command to visualize the commit history and understand the relationship between different branches.  
 
-In summary, while I attempted to use Mercurial's branching feature for the ca-part2 implementation, I encountered a merge error due to the branch being an ancestor of the current working directory. Despite trying various commands to resolve the issue, I was unable to successfully merge the branches within the given timeframe.
+In summary, while I attempted to use Mercurial's branching feature for the ca-part2 implementation, I encountered a merge error due to the branch being an ancestor of the current working directory. Despite trying various commands to resolve the issue, I was unable to successfully merge the branches within the given timeframe. So [this](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images#step-49) is an image demonstrating the final outcame of the branches in mercurial,
 
 ## More informations:
 
