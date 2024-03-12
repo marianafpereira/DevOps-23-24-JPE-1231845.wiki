@@ -105,3 +105,6 @@ On this page, I showcase images depicting the steps I took to achieve the projec
 
 ## Step 35
 ![step 35](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/627e17a5-508f-42ad-bddf-ce7ee827227a)
+
+## Step 36
+![step 36](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/796264ea-fc24-46bb-990d-4702418a63db)
