@@ -125,3 +125,25 @@ On this page, I showcase images depicting the steps I took to achieve the projec
 ![step 41](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/106e9920-4256-4a82-a77b-c9101f5e7386)
 
 ## Step 42
+![step 42](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/0df9956e-a295-43de-8e5a-0ba6ff38fa50)
+
+## Step 43
+![step 43](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/902bce63-fe76-47ed-9f70-00804f9cea42)
+
+## Step 44
+![ep 44](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/4c75e9ca-3675-469b-8cd7-ab5460e6fa17)
+
+## Step 45
+![step 45](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/4e2f3a8d-1a3f-4d4e-abe9-492c12a672d6)
+
+## Step 46
+![step 46](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/44733c39-4c6f-450f-b499-259a4010bede)
+
+## Step 47
+![step 47](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/d747f8a7-7d64-403e-8612-dc705a5c48e7)
+
+## Step 48
+![step 48](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/149ab466-2dd8-44e8-bbea-30c5d6b5dad4)
+
+## Step 49
+![step 49](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/f5a59c89-e40c-4a2a-ac2d-9dd180e1423c)
