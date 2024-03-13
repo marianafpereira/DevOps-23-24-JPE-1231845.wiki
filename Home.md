@@ -392,7 +392,7 @@ Commands like hg heads, hg branches, and hg update can be used to inspect the st
 
 In summary, while I attempted to use Mercurial's branching feature for the ca-part2 implementation, I encountered a merge error due to the branch being an ancestor of the current working directory. Despite trying various commands to resolve the issue, I was unable to successfully merge the branches within the given timeframe. So [this](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images#step-49) is an image demonstrating the final outcame of the branches in mercurial.
 
-##Glossary: :receipt:
+## Glossary: :receipt:
 
 In this project, clarity and consistency are vital for effective collaboration. That's why I've created this glossary. It's a concise list of terms and definitions related to the project's technologies and methodologies. Here's why it's important:
 
