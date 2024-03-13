@@ -408,7 +408,7 @@ In this project, clarity and consistency are vital for effective collaboration. 
 
 * Facilitating Collaboration: Bridges the gap between different domains, fostering cross-disciplinary collaboration.
 
-This glossary serves as a cornerstone for effective communication and knowledge management within our project.
+This glossary serves as a cornerstone for effective communication and knowledge management within this project.
 
 ## More informations: :open_book:
 
