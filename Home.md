@@ -1,14 +1,14 @@
 # Welcome to the DevOps-23-24-JPE-1231845 wiki! :wave:
 
-## Version Control with Git
+## Version Control with Git :clipboard:
 
-### Assignment Overview:
+### Assignment Overview: :round_pushpin:
 
 * Start Date: February 26
 * End Date: March 13
 * Development Repository: Individual repository created for DevOps purposes
 
-### CA1: Operative Guidelines
+### CA1: Operative Guidelines :straight_ruler:
 
 Use of private repository created in the previous week.
 Utilize Git through the command line interface.
@@ -18,7 +18,7 @@ Organize files specific to each assignment within dedicated folders.
 Provide a technical report in the readme.md file related to the assignment.
 Multiple commits are anticipated throughout the assignment.
 
-### CA1: Goals/Requirements (1/3)
+### CA1: Goals/Requirements (1/3) :straight_ruler:
 
 Assignment divided into two parts: first week without branches and second week utilizing branches.
 In the first part, work solely on the master branch.
@@ -28,7 +28,7 @@ Develop a new feature, adding a field to record employee years within the compan
 Include support for the new field, add unit tests, and debug server and client components.
 Upon completion, commit changes, create a new tag, and mark repository with tag ca1-part1.
 
-### CA1: Goals/Requirements (2/3) - First Week, no branches
+### CA1: Goals/Requirements (2/3) - First Week, no branches :straight_ruler:
 
 Develop solely on the master branch.
 Copy application code into a new folder.
@@ -37,7 +37,7 @@ Introduce a new feature: adding a field for employee tenure.
 Include support, unit tests, and debug as necessary.
 Upon completion, commit changes, create a new tag, and mark repository accordingly.
 
-### CA1: Goals/Requirements (3/3) - Second Week, using branches
+### CA1: Goals/Requirements (3/3) - Second Week, using branches :straight_ruler:
 
 Utilize the master branch for publishing stable application versions.
 Develop new features in separate branches named after the feature.
@@ -46,14 +46,14 @@ Debug server and client components.
 Merge completed features and bug fixes into master, creating new tags accordingly.
 Mark repository with tags indicating completion of each part of the assignment.
 
-### CA1: Alternative Solution
+### CA1: Alternative Solution :pushpin:
 
 Present an alternative technological solution for version control not based on Git.
 Analyze how the alternative tool compares to Git regarding version control features.
 Describe how the alternative tool could be used to achieve the goals presented in the assignment.
 Implement the alternative design presented in the assignment.
 
-### Technical Report Requirements:
+### Technical Report Requirements: :page_with_curl:
 
 Produce a technical report in the readme.md file located in the repository folder related to CA1.
 Use markdown syntax.
@@ -62,7 +62,7 @@ Follow a tutorial-style format.
 Include steps used to achieve requirements and justifications for options.
 Include sections dedicated to the analysis and implementation of the alternative solution.
 
-## Introduction
+## Introduction :round_pushpin:
 
 Welcome to the repository for the first class assignment of the DevOps course. This project is a demonstration of various DevOps practices and tools, including Git for version control, Spring Boot for backend development, and React for frontend development.
 This is a technical report for de Class Assignment 1, of the DevOps class from the "Switch - Curso de Especialização em Desenvolvimento de Software" made by Mariana Pereira, student nº 1231845.
@@ -74,13 +74,13 @@ The new fields added include jobYears, jobTitle, and email. The email field also
 
 Please refer to the individual sections for a detailed explanation of each step. We hope this document helps you understand the processes and practices used in this assignment.
 
-## Part 1: Direct Work on Master Branch
+## Part 1: Direct Work on Master Branch :file_folder:
 
-### Objective
+### Objective :heavy_check_mark:
 
 To implement the initial setup and a new feature directly on the master branch without using additional branches.
 
-## 1. Tutorial for v1.0.0
+## 1. Tutorial for v1.0.0 :wrench:
 
 The first step in the assignment is to create a new Git repository and set it up for the project. This involves creating a new repository on GitHub, initializing a local repository and pushing the initial commit to the remote repository.
 
@@ -96,9 +96,9 @@ In this part of the project, we are setting up a new Git repository for the Empl
 
 These steps demonstrate the initial setup of a Git repository, including creating a new repository on GitHub, initializing a local Git repository, linking the local and remote repositories, adding files to the Git staging area, committing changes, and pushing commits to a remote repository.
 
-## Procedures For The CA1
+## Procedures For The CA1 :clipboard:
 
-### Overview
+### Overview :chart_with_downwards_trend:
 
 The assignment comprises several essential tasks:
 
@@ -119,11 +119,11 @@ The assignment comprises several essential tasks:
 13. Merge and Tag: Merge the bug fix branch into the master branch and tag the repository as v1.3.1.
 14. Assignment Conclusion: Mark the repository with the tag ca1-part2 upon completing the assignment.
 
-## 2. Tutorial for ca-part1
+## 2. Tutorial for ca-part1 :wrench:
 
 To complete the tasks outlined in the assignment, follow these steps using the command line or Git Bash:
 
-#### 1. Copying the Tutorial Application
+#### 1. Copying the Tutorial Application :black_nib:
 
 The initial steps of the assignment involve setting up the project repository. This is done by cloning an existing
 repository from GitHub into a new folder named CA1. Here's a detailed explanation of each step:
@@ -140,7 +140,7 @@ repository from GitHub into a new folder named CA1. Here's a detailed explanatio
    further development. In the following steps of the assignment, you will modify this application to add new features
    and functionality.
 
-#### 2. Running the Spring Boot Application
+#### 2. Running the Spring Boot Application :computer:
 
 The initial steps of the assignment involve setting up the project repository. This is done by adding all the files in
 the current directory to the Git staging area, moving the files from the tut-react-and-spring-data-rest folder to the
@@ -165,7 +165,7 @@ application by navigating to http://localhost:8080 in a web browser. Here's a de
 These steps set up the project repository and prepare it for further development. As you continue to work on the
 project, you will create more issues, make more commits, and create more tags to track your progress.
 
-#### 3. Tutorial for V1.1.0 of CA1
+#### 3. Tutorial for V1.1.0 :wrench:
 
 The initial steps of the assignment involve setting up the project repository. This is done by copying the 'basic'
 directory and the 'pom.xml' file from the 'tut-react-and-spring-data-rest' directory to the 'CA1' directory,
@@ -190,7 +190,7 @@ of the remote repository. Here's an explanation of the steps:
 These steps set up the project repository and prepare it for further development. As you continue to work on the
 project, you will create more issues, make more commits, and create more tags to track your progress.
 
-#### 4. Tutorial for V1.2.0, V1.2.1 and ca1-part1
+#### 4. Tutorial for V1.2.0, V1.2.1 and ca1-part1 :wrench:
 
 In this part of the project, we are extending the functionality of the Employee Management System by adding a new field
 to the Employee entity and creating unit tests to ensure the correct functionality of this new field. Here's a detailed
@@ -216,14 +216,14 @@ These steps extend the functionality of the Employee Management System by adding
 creating unit tests for this new field. They also demonstrate the use of Git for version control, including committing
 changes, pushing commits to a remote repository, and creating and pushing tags.
 
-## Part 2:  Work with Branches
+## Part 2:  Work with Branches :deciduous_tree:
 
-### Objective
+### Objective :heavy_check_mark:
 
 To implement new features and fixes on separate branches, then merge these branches into the master branch. 
 This approach allows for isolated development of each feature or fix, reducing the risk of conflicts and making it easier to track changes.
 
-#### 1. Tutorial for V1.3.0
+#### 1. Tutorial for V1.3.0 :wrench:
 
 In this part of the project, we are extending the functionality of the Employee Management System by adding a new field,
 email, to the Employee entity and ensuring that the server only accepts Employees with valid email addresses. Here's a
@@ -256,7 +256,7 @@ These steps extend the functionality of the Employee Management System by adding
 and creating unit tests for this new field. They also demonstrate the use of Git for version control, including creating
 branches, merging changes, committing changes, pushing commits to a remote repository, and creating and pushing tags.
 
-#### 2. Tutorial for V1.3.1 and ca1-part2
+#### 2. Tutorial for V1.3.1 and ca1-part2 :wrench:
 
 In this part of the project, we are enhancing the functionality of the Employee Management System by adding validation
 to the email field in the Employee entity. Here's a detailed explanation of each step:
@@ -296,7 +296,7 @@ Employee entity and creating unit tests for this new validation. They also demon
 control, including creating branches, merging changes, committing changes, pushing commits to a remote repository, and
 creating and pushing tags.
 
-## Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM
+## Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM :eyes: :thought_balloon:
 
 Mercurial, like Git, is a free, distributed version control system, also known as a revision control system or Mercurial
 source control. It's utilized by software development teams to manage and track changes across projects. Despite its
@@ -331,7 +331,7 @@ The subsequent section offers an examination of Mercurial as an alternative vers
 emphasizes its features, contrasts with Git, and its potential application to the assignment objectives. However, it was
 not utilized in the assignment.
 
-### 1. Contrast with Git
+### 1. Contrast with Git :clipboard:
 
 1. Simplicity: Mercurial is frequently commended for its simplicity and direct command set. Novice users might perceive
    Mercurial to be more accessible than Git, which possesses a steeper learning curve due to its more comprehensive set
@@ -368,7 +368,7 @@ not utilized in the assignment.
 13. Community and Support: Information about the Mercurial community, how to get support, and where to find additional
     resources for learning Mercurial.
 
-## Conclution
+## Conclution :female_detective:
 
 In the course of this project, I encountered a few challenges and learned several important concepts. One of the major difficulties I faced was related to the merging of branches. In the process of merging branches, I initially did not use the git merge --no-ff command. This command prevents a fast-forward merge, which occurs when the current branch hasn't diverged from the target branch being merged in. Instead of creating a new commit to represent the merge, Git simply moves the current branch forward until it's at the same commit as the target branch.  
 
@@ -392,7 +392,7 @@ Commands like hg heads, hg branches, and hg update can be used to inspect the st
 
 In summary, while I attempted to use Mercurial's branching feature for the ca-part2 implementation, I encountered a merge error due to the branch being an ancestor of the current working directory. Despite trying various commands to resolve the issue, I was unable to successfully merge the branches within the given timeframe. So [this](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images#step-49) is an image demonstrating the final outcame of the branches in mercurial.
 
-## More informations:
+## More informations: :open_book:
 
 For better understanding of this project please visit:
 * [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary)
