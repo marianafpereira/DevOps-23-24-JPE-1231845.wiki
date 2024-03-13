@@ -296,7 +296,7 @@ Employee entity and creating unit tests for this new validation. They also demon
 control, including creating branches, merging changes, committing changes, pushing commits to a remote repository, and
 creating and pushing tags.
 
-## Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM :eyes: :thought_balloon:
+## Part 3 - Examination of an Alternative Version Control Solution: Mercurial SCM :thought_balloon:
 
 Mercurial, like Git, is a free, distributed version control system, also known as a revision control system or Mercurial
 source control. It's utilized by software development teams to manage and track changes across projects. Despite its
