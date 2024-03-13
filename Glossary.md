@@ -25,7 +25,8 @@ A task or item that needs to be addressed within a project. Issues can be used t
 # M
 ## Markdown: 
 A lightweight markup language with plain-text formatting syntax. It is often used to write documentation and readme files in software projects, including those managed with Git and Mercurial.
-## Master Branch: The default branch in both Git and Mercurial repositories, typically used to represent the stable, production-ready version of the codebase.
+## Master Branch: 
+The default branch in both Git and Mercurial repositories, typically used to represent the stable, production-ready version of the codebase.
 
 ## Mercurial: 
 A distributed version control system (DVCS) similar to Git, used for tracking changes in source code during software development.
