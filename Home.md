@@ -395,6 +395,6 @@ In summary, while I attempted to use Mercurial's branching feature for the ca-pa
 ## More informations: :open_book:
 
 For better understanding of this project please visit:
-* [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary)
-* [Project Images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images)
-* [README](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/README.md)
+* [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary) :point_left:
+* [Project Images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images) :point_left:
+* [README](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/README.md) :point_left:
