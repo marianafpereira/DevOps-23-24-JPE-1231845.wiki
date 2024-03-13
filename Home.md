@@ -392,6 +392,24 @@ Commands like hg heads, hg branches, and hg update can be used to inspect the st
 
 In summary, while I attempted to use Mercurial's branching feature for the ca-part2 implementation, I encountered a merge error due to the branch being an ancestor of the current working directory. Despite trying various commands to resolve the issue, I was unable to successfully merge the branches within the given timeframe. So [this](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images#step-49) is an image demonstrating the final outcame of the branches in mercurial.
 
+##Glossary: :receipt:
+
+In this project, clarity and consistency are vital for effective collaboration. That's why I've created this glossary. It's a concise list of terms and definitions related to the project's technologies and methodologies. Here's why it's important:
+
+* Clarifying Terminology: Ensures everyone understands key terms like "commit" or "merge" consistently.
+
+* Reducing Ambiguity: Eliminates misunderstandings by defining technical jargon explicitly.
+
+* Onboarding New Members: Helps new team members quickly familiarize themselves with project-specific terminology.
+
+* Enhancing Documentation: Enriches the comprehensibility and usability of project documentation by providing clear references.
+
+* Promoting Consistency: Maintains consistent communication and terminology across all project-related discussions and artifacts.
+
+* Facilitating Collaboration: Bridges the gap between different domains, fostering cross-disciplinary collaboration.
+
+This glossary serves as a cornerstone for effective communication and knowledge management within our project.
+
 ## More informations: :open_book:
 
 For better understanding of this project please visit:
