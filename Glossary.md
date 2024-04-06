@@ -1,4 +1,4 @@
-# Glossart For CA1
+# Glossary For CA1
 # A
 ## Alternative Solution: 
 An alternative approach or tool that can be used instead of the primary solution. In this context, it refers to alternative version control systems other than Git.
