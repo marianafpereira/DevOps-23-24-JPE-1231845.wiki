@@ -44,4 +44,6 @@ Usage: Version control systems such as Git are utilized in this project to manag
 Definition: testImplementation is a configuration in Gradle that specifies dependencies required for testing purposes only. These dependencies are used during the testing phase but are not included in the final build or distribution of the application.
 Usage: In this project, testImplementation is used in the build.gradle file to specify dependencies required for unit testing, ensuring that they are available during the testing phase but not included in the final build of the application.
 
-This glossary provides a quick reference for understanding key terms and concepts used throughout the Class Assignment 2 Part 1 project.
+
+
+*This glossary provides a quick reference for understanding key terms and concepts used throughout the Class Assignment 2 Part 1 project.*
