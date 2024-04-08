@@ -1,7 +1,7 @@
 # Welcome to the DevOps-23-24-JPE-1231845 wiki! :wave:
 This wiki serves as a comprehensive resource for the class assignments enrolled in the DevOps class, where i delve into various tools and concepts essential for modern software development and operations.
 
-# Course Overview
+# Course Overview :clipboard:
 The DevOps class aims to provide students with a deep understanding of DevOps principles, methodologies, and tools. Throughout the course, i will explore a wide range of topics, including but not limited to:
 
 - Version Control Systems (e.g., Git)
@@ -17,13 +17,13 @@ My primary mode of collaboration and version control is through a Git repository
 
 Repository URL: https://github.com/marianafpereira/DevOps-23-24-JPE-1231845
 
-# Wiki Sections
+# Wiki Sections :page_with_curl:
 
-## *Getting Started:* 
+## *Getting Started:* :pencil2:
 
 This section provides essential information for newcomers to the class. It includes instructions for setting up development environments, installing necessary tools, and accessing course materials.
 
-## *Concepts and Tools:*
+## *Concepts and Tools:* :wrench:
 
 Here, we delve into the fundamental concepts of DevOps and explore various tools commonly used in the industry. Each tool is accompanied by detailed explanations, tutorials, and hands-on exercises.
 
@@ -44,7 +44,7 @@ Dive into Vagrant, a tool for creating and managing virtualized development envi
 Introduction to the Spring Framework, a comprehensive toolset for building enterprise Java applications. Explore various modules, including Spring Boot, Spring MVC, and Spring Data.
 
 
-# Projects and Assignments: 
+# Projects and Assignments: :pencil:
 
 In this section, students will find details about class projects, assignments, and assessments. Each project is designed to reinforce learning objectives and provide practical hands-on experience with DevOps tools and practices.
 
@@ -66,11 +66,11 @@ Where are some information's about the Class Assignments:
 - [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA2-PART1)
 - [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA2-Part1)
 
-# Contribution Guidelines
+# Contribution Guidelines :point_left:
 
 Students are encouraged to actively contribute to the wiki by adding new content and improving existing documentation.
 
-# Contact Information
+# Contact Information :email:
 For any questions, clarifications, or feedback regarding the course or the wiki, please feel free to contact the course instructors:
 
 - Professor Joaquim Santos: jpe@isep.ipp.pt
