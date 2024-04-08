@@ -48,6 +48,24 @@ Introduction to the Spring Framework, a comprehensive toolset for building enter
 
 In this section, students will find details about class projects, assignments, and assessments. Each project is designed to reinforce learning objectives and provide practical hands-on experience with DevOps tools and practices.
 
+Where are some information's about the Class Assignments:
+## CA1 
+- [Repository](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/tree/master/CA1)
+- [readMe](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA1/README.md)
+- [wiki](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA1-Home)
+- [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary)
+- [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images)
+
+## CA 2 
+- [Repository](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/tree/master/CA2)
+- [readMe](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA2/README.md)
+### Part 1
+- [Repository](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/tree/master/CA2/Part1)
+- [readMe](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA2/Part1/README.md)
+- [wiki](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA2-Part1-Home)
+- [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA2-PART1)
+- [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA2-Part1)
+
 # Contribution Guidelines
 
 Students are encouraged to actively contribute to the wiki by adding new content and improving existing documentation.
