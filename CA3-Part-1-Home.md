@@ -1,6 +1,6 @@
 # Introduction :books:
 
-Welcome to the wiki home for Class Assignment 3 (CA3) Part 1! This section explores the practical application of virtualization techniques using tools like VirtualBox and Vagrant. The primary objective is to migrate and execute existing projects from prior assignments within a virtualized Ubuntu environment. By doing so, we aim to achieve a consistent development environment across various systems, isolating all functionalities and dependencies from the host systems.
+Welcome to the wiki home for Class Assignment 3 (CA3) Part 1! This section explores the practical application of virtualization techniques using tools like VirtualBox. The primary objective is to migrate and execute existing projects from prior assignments within a virtualized Ubuntu environment. By doing so, we aim to achieve a consistent development environment across various systems, isolating all functionalities and dependencies from the host systems.
 
 # Table of Contents :books:
 - *[Project Setup](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#project-setup-pushpin)*
