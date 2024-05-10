@@ -12,7 +12,7 @@ Welcome to the wiki home for Class Assignment 3 (CA3) Part 1! This section explo
 ## Introduction and Objectives of Part 1
 
 CA3 Part 1 focuses on:
-- Understanding and implementing virtualization using VirtualBox and Vagrant.
+- Understanding and implementing virtualization using VirtualBox.
 - Migrating and executing existing projects within a virtualized Ubuntu environment.
 - Documenting the setup process and configurations.
 - Running specific projects: a Spring Boot tutorial and a Gradle demonstration.
