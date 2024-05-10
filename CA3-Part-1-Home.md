@@ -9,7 +9,7 @@ Welcome to the wiki home for Class Assignment 3 (CA3) Part 1! This section explo
 - *[Conclusion](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#conclusion-)*
 - *[Version Control and Documentation](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#version-control-and-documentation-)*
 
-## Introduction and Objectives of Part 1
+## Introduction and Objectives of Part 1 :books:
 
 CA3 Part 1 focuses on:
 - Understanding and implementing virtualization using VirtualBox.
