@@ -8,7 +8,7 @@
 - [CA2 Part 2 Home](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA2-Part-2-Home)
 - [Glossary CA2 Part2](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA2-PART-2)
 - [Project Images For CA2 Part2](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA2-Part2)
-- [CA3 Part 1 Home](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home)
+- [CA3 Part 1 Home](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-1-Home)
 - [Glossary CA3 Part1](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA3-PART-2)
 - [Project Images For CA3 Part1](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA3-Part2)
 - [CA3 Part 2 Home](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home)
