@@ -7,11 +7,11 @@ Throughout this tutorial, we will embark on a hands-on journey, from setting up 
 So, let's roll up our sleeves, dive into the world of VirtualBox, and unlock the potential of efficient software development practices.
 
 # Table of Contents :books:
-- Project Setup
-- CA3 Part 1 - Virtualization with VirtualBox
-- Troubleshooting and Issues
-- Conclusion
-- Version Control and Documentation
+- *[Project Setup](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#project-setup-pushpin)*
+- *[CA3 Part 1 - Virtualization with VirtualBox](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#ca3-part-1---virtualization-with-virtualbox-%EF%B8%8F)*
+- *[Troubleshooting and Issues](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#troubleshooting-and-issues-%EF%B8%8F)*
+- *[Conclusion](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#conclusion-)*
+- *[Version Control and Documentation](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part-2-Home#version-control-and-documentation-)*
 
 ## Project Setup :pushpin:
 
