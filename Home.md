@@ -66,6 +66,28 @@ Where are some information's about the Class Assignments:
 - [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA2-PART1)
 - [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA2-Part1)
 
+### Part 2
+- [Repository](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/tree/master/CA2/Part2)
+- [readMe](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA2/Part2/README.md)
+- [wiki](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA2-Part2-Home)
+- [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA2-PART2)
+- [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA2-Part2)
+
+## CA 3 
+- [Repository](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/tree/master/CA3)
+### Part 1
+- [readMe](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA3/Part1/READMEPart1.md)
+- [wiki](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part1-Home)
+- [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA3-PART1)
+- [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA3-Part1)
+
+### Part 2
+- [Repository](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/tree/master/CA3/Part2)
+- [readMe](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA3/Part2/READMEPart2.md)
+- [wiki](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA3-Part2-Home)
+- [Glossary](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA3-PART2)
+- [Project images](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA3-Part2)
+
 # Contribution Guidelines :point_left:
 
 Students are encouraged to actively contribute to the wiki by adding new content and improving existing documentation.
