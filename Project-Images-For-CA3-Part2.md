@@ -59,3 +59,6 @@
 
 # Step 20
 ![step 20](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/dec6bf90-53cd-464f-a2dd-8ad70f72f516)
+
+# Step 21 
+![step 21](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/60e985f9-8e76-48b5-9617-62253517c5f4)
