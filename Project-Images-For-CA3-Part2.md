@@ -39,3 +39,21 @@
 
 # Step 14
 ![step 14](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/b7bc757c-c117-40d8-9acc-7e5dc3a95198)
+
+# Step 15
+![step 15](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/d2052e92-7119-40f7-9fa3-ab90424a8ad5)
+
+# Step 16
+![step 16](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/e0688c4f-4320-414b-b78f-ae347bc0e3e4)
+
+# Step 17
+![step 17](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/9d33750f-7ab1-4e28-b934-2b9541d2d5ee)
+
+# Step 18
+![step 18](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/640ef252-0363-4d6c-b64b-ba098eade2e9)
+
+# Step 19
+![step 19](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/a7e73ab5-faa3-49e5-8a38-2d51136cf8b8)
+
+# Step 20
+![step 20](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/dec6bf90-53cd-464f-a2dd-8ad70f72f516)
