@@ -1,3 +1,4 @@
+# Ubuntu
 # Step 1
 ![step 1](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/9b896d50-7e9f-404c-8953-34f07888dc7c)
 
@@ -40,6 +41,7 @@
 # Step 14
 ![step 14](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/b7bc757c-c117-40d8-9acc-7e5dc3a95198)
 
+# Hyper-v
 # Step 15
 ![step 15](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/d2052e92-7119-40f7-9fa3-ab90424a8ad5)
 
