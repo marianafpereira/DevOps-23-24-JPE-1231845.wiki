@@ -33,3 +33,5 @@
 ![step 6](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/6691c8b7-fd6b-498f-9712-9dc454f023e9)
 
 ![step 7](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/6e1da56a-0d10-41e6-b31b-d532fdd4ed56)
+
+![step 17](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/assets/147651953/831fd731-e605-41ff-8d58-3068614e5a14)
