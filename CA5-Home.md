@@ -19,7 +19,7 @@ For more detailed information and resources related to CA5, please refer to the 
 - [Wiki Home](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/CA5-Home)
 - [Glossary CA5](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Glossary-CA5)
 - [Project Images For CA5](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/wiki/Project-Images-For-CA5)
-- [readme](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/CA5)
+- [readme](https://github.com/marianafpereira/DevOps-23-24-JPE-1231845/blob/master/CA5/README.md)
 
 ## Objectives of CA5 📍
 CA5 aims to:
